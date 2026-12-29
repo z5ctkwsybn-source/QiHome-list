@@ -11,3 +11,4 @@
 ||lh2.googleusercontent.com^
 ||lh1.googleusercontent.com^
 ||8.8.8.8^
+||yt3.googleusercontent.com^
