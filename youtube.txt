@@ -12,3 +12,36 @@
 ||lh1.googleusercontent.com^
 ||8.8.8.8^
 ||yt3.googleusercontent.com^
+! Title: QiOs YouTube Ads Filter
+! Version: 1.1.1
+||2mdn.net^
+||doubleclick.net^
+||doubleclick.com^
+||doubleclickads.net^
+||doubleclickbygoogle.com^
+||doubleclicksearch.com^
+||googlesyndication.com^
+||googletagservices.com^
+||googleadservices.com^
+||googleads.com^
+||googleadsserving.cn^
+||adservice.google.com^
+||adservice.google.com.vn^
+||ad.youtube.com^
+||ads.youtube.com^
+||moatads.com^
+||innovid.com^
+||fwmrm.net^
+||adform.net^
+||adsafeprotected.com^
+||fastclick.net^
+||tubemogul.com^
+||flashtalking.com^
+||doubleclick-cn.net^
+||doubleclick.de^
+||doubleclick.ne.jp^
+||googlesyndication-cn.com^
+||googletagservices-cn.com^
+||googleadservices-cn.com^
+||2mdn-cn.net^
+||2mdnsys.com^
